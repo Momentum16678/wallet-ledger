@@ -1,0 +1,1 @@
+-- TODO: create the accounts and transfers tables. See README.md, step 2.
